@@ -1,7 +1,7 @@
 
 let potteryKey = 1;
 
-const makePottery = (pieceShape, pieceWeight, pieceHeight) => {
+export const makePottery = (pieceShape, pieceWeight, pieceHeight) => {
     let piece = {
         shape: pieceShape,
         weight: pieceWeight,

@@ -1,9 +1,10 @@
 // Imports go first
+import { makePottery } from "./PotteryWheel.js"
 
 
 
 // Make 5 pieces of pottery at the wheel
-let mug = makePottery()
+let mug = makePottery("mug", 2, 5)
 
 
 // Fire each piece of pottery in the kiln
