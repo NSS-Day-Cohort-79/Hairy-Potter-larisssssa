@@ -47,3 +47,16 @@ frame = toSellOrNotToSell(frame)
 
 // Invoke the component function that renders the HTML list
 
+const potteryHTML = potteryList();
+
+export const renderPotteryListToDOM = (potteryHTML) => {
+    const potteryList = document.getElementById("potteryList");
+
+    if (potteryList) {
+        potteryList.innerHTML = potteryHTML;
+    } else {
+        console.error('Could not find element with class name "potteryList"');
+    }
+}
+
+renderPotteryListToDOM(potteryHTML);
