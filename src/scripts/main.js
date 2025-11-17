@@ -1,5 +1,6 @@
 // Imports go first
 import { firePottery } from "./Kiln.js"
+import { toSellOrNotToSell } from "./PotteryCatalog.js"
 import { makePottery } from "./PotteryWheel.js"
 
 
@@ -11,7 +12,6 @@ let bowl = makePottery("bowl", 3, 3)
 let vase = makePottery("vase", 5, 12)
 let frame = makePottery("frame", 2, 8)
 
-
 // console.log(mug)
 // console.log(plate)
 // console.log(bowl)
@@ -19,21 +19,30 @@ let frame = makePottery("frame", 2, 8)
 // console.log(frame)
 
 // Fire each piece of pottery in the kiln
-let firedMug = firePottery(mug, 1000)
-let firedPlate = firePottery(plate, 2000)
-let firedBowl = firePottery(bowl, 2300)
-let firedVase = firePottery(vase, 2100)
-let firedFrame = firePottery(frame, 4000)
+mug = firePottery(mug, 1000)
+plate = firePottery(plate, 2000)
+bowl = firePottery(bowl, 2300)
+vase = firePottery(vase, 2100)
+frame = firePottery(frame, 4000)
 
-// console.log(firedMug)
-// console.log(firedPlate)
-// console.log(firedBowl)
-// console.log(firedVase)
-// console.log(firedFrame)
-
+// console.log(mug)
+// console.log(plate)
+// console.log(bowl)
+// console.log(vase)
+// console.log(frame)
 
 // Determine which ones should be sold, and their price
+mug = toSellOrNotToSell(mug)
+plate = toSellOrNotToSell(plate)
+bowl = toSellOrNotToSell(bowl)
+vase = toSellOrNotToSell(vase)
+frame = toSellOrNotToSell(frame)
 
+// console.log(mug)
+// console.log(plate)
+// console.log(bowl)
+// console.log(vase)
+// console.log(frame)
 
 // Invoke the component function that renders the HTML list
 
