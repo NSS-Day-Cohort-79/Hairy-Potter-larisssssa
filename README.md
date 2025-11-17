@@ -114,13 +114,15 @@ In the `main.js` module, invoke the `PotteryList` component function. Take its r
 
 **THEN PUSH YOUR CODE TO GITHUB**
 
-
 ## Vocabulary and Understanding
 
 > 🧨 Before you click the "Assessment Complete" button on the Learning Platform, add your answers below for each question and make a commit. It is your option to request a face-to-face meeting with a coach for a vocabulary review.
 
 1. Explain how you got the HTML, with the correct data, displayed in the browser?
-   > Your answer here
+   > First step is to create a string is for the HTML, `potteryHTML`. In the `main.js` module, the HTML string is imported.
+   > Then, define a function to render the string to the DOM. In this function, get the element by the `id` in the HTML file where the HTML will be displayed, by using the `getElementById` method, passing the `id` as the argument.
+   > If the element with the given id exists, use the `innerHTML` method to set the markup in `potteryHTML`.
+   > Lastly, invoke the render to DOM function passing the HTML string as the argument.
 2. In the **PotteryList** module, when you iterate your pottery, you need to show the evidence of what the **weight** property's value is for the 2nd piece of pottery. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
    > Paste your video's public URL here
 3. The **PotteryWheel** module has a single function named `makePottery`. Why doesn't that module have all of the other code in it?
