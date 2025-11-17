@@ -6,10 +6,9 @@ export const toSellOrNotToSell = (potteryPiece) => {
         } else {
             potteryPiece.price = 20;
         }
+        pottery.push(potteryPiece)
     }
     
-    pottery.push(potteryPiece)
-
     return potteryPiece
 }
 
