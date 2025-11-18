@@ -126,8 +126,30 @@ In the `main.js` module, invoke the `PotteryList` component function. Take its r
 2. In the **PotteryList** module, when you iterate your pottery, you need to show the evidence of what the **weight** property's value is for the 2nd piece of pottery. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
    > Paste your video's public URL here
 3. The **PotteryWheel** module has a single function named `makePottery`. Why doesn't that module have all of the other code in it?
-   > Your answer here
+   > The **PotteryWheel** module only has a single function, `makePottery`, because breaking down programs into specific tasks allows the program to be more organized, easier to debug, and more accessible in the program. If all the functions were in one module, but you only needed to run `makePottery`, you will end up having to load more imports and functions than are necessary, taking up time and space.
 4. The pottery shop has learned that there is a set of customers that are willing to buy cracked pottery at a discounted price of $2.50. That means that the cracked pottery should now be displayed in the catalog. Explain the changes that this new business strategy would cause to your algorithm.
-   > Your answer here
+
+   > Currently, in the **PotteryCatalog** module, the first check in the function `toSellOrNotToSell` is to check if the piece of pottery is cracked, and if the cracked key is set to `false`, we move into the the pricing stage.
+   > To update the algorithm to price the cracked pottery, it would be required add an `else` to the cracked check, so that if the piece of pottery is cracked, add the price of $2.50, and push the piece of pottery to the pottery array.
+
+   > Updated algorithm
+
+   ```javascript
+   export const toSellOrNotToSell = (potteryPiece) => {
+     if (!potteryPiece.cracked) {
+       if (potteryPiece.weight >= 6) {
+         potteryPiece.price = 40;
+       } else {
+         potteryPiece.price = 20;
+       }
+     } else {
+       potteryPiece.price = 2.5;
+     }
+     pottery.push(potteryPiece);
+
+     return potteryPiece;
+   };
+   ```
+
 5. In the **Kiln** module, you have a `firePottery()` function. You need to demonstrate how to use the debugger to verify the values of the parameters for that function when your code runs. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
    > Paste your video's public URL here
