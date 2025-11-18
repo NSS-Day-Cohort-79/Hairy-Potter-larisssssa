@@ -124,7 +124,7 @@ In the `main.js` module, invoke the `PotteryList` component function. Take its r
    > If the element with the given id exists, use the `innerHTML` method to set the markup in `potteryHTML`.
    > Lastly, invoke the render to DOM function passing the HTML string as the argument.
 2. In the **PotteryList** module, when you iterate your pottery, you need to show the evidence of what the **weight** property's value is for the 2nd piece of pottery. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
-   > Paste your video's public URL here
+   > [Loom video link](https://www.loom.com/share/3476dfe7e12a4e85ac16ee464095c756)
 3. The **PotteryWheel** module has a single function named `makePottery`. Why doesn't that module have all of the other code in it?
    > The **PotteryWheel** module only has a single function, `makePottery`, because breaking down programs into specific tasks allows the program to be more organized, easier to debug, and more accessible in the program. If all the functions were in one module, but you only needed to run `makePottery`, you will end up having to load more imports and functions than are necessary, taking up time and space.
 4. The pottery shop has learned that there is a set of customers that are willing to buy cracked pottery at a discounted price of $2.50. That means that the cracked pottery should now be displayed in the catalog. Explain the changes that this new business strategy would cause to your algorithm.
@@ -152,4 +152,4 @@ In the `main.js` module, invoke the `PotteryList` component function. Take its r
    ```
 
 5. In the **Kiln** module, you have a `firePottery()` function. You need to demonstrate how to use the debugger to verify the values of the parameters for that function when your code runs. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
-   > Paste your video's public URL here
+   > [Loom video link](https://www.loom.com/share/04d7822f16e14c37b1b3d53ae010596b)
